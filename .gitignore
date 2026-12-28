@@ -1,0 +1,9 @@
+# Build / IDE temporary files
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+.DS_Store
+Thumbs.db
